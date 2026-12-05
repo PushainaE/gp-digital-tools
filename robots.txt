@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gpdigitaltools.github.io/gp-digital-tools/sitemap.xml

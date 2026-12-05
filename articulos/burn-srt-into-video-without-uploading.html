@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:"><meta charset="utf-8"><title>Burn an SRT into a Video Without Uploading It | GP Digital</title><meta name="description" content="Already have an SRT? Burn it into a 9:16 MP4 in your browser, with reading-speed checks and safe-zone placement. No upload, no subscription."><meta property="og:title" content="Burn an SRT into a Video Without Uploading It | GP Digital"><meta property="og:description" content="Already have an SRT? Burn it into a 9:16 MP4 in your browser, with reading-speed checks and safe-zone placement. No upload, no subscription."><meta property="og:type" content="website"><link rel="canonical" href="https://gpdigitaltools.github.io/gp-digital-tools/articulos/burn-srt-into-video-without-uploading.html"><meta property="og:url" content="https://gpdigitaltools.github.io/gp-digital-tools/articulos/burn-srt-into-video-without-uploading.html"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Burn an SRT into a Video Without Uploading It", "description": "Already have an SRT? Burn it into a 9:16 MP4 in your browser, with reading-speed checks and safe-zone placement. No upload, no subscription.", "url": "https://gpdigitaltools.github.io/gp-digital-tools/articulos/burn-srt-into-video-without-uploading.html", "inLanguage": "en", "author": {"@type": "Organization", "name": "GP Digital"}}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:0 auto;padding:24px;line-height:1.6;color:#1a1a1a}h1{line-height:1.2}pre{background:#f4f4f4;padding:12px;overflow:auto}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:6px;text-align:left}.cta{display:inline-block;background:#111;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;margin:8px 0}</style>
+</head>
+<body>
+<h1>Burn an SRT you already have into a vertical video, without uploading the footage</h1>
+
+<p>You edited the short, you exported the SRT from Premiere, Resolve, CapCut or your transcription tool, and the client wants a final MP4 with the captions burned in. Most caption apps ask you to upload the clip again, re-transcribe it and pay a monthly plan just to get your own text back on screen. If the text is already correct, that is wasted time and an unnecessary upload of unreleased client footage.</p>
+
+<p>This guide shows a local workflow: the video and the SRT stay on your computer, the captions are checked against reading rules, placed above the TikTok, Reels and Shorts interface, and exported as an MP4.</p>
+
+<p><a class="cta" href="../herramientas/shorts_caption_burner_safezone.html">Open the SRT caption burner</a></p>
+
+<h2>What you need</h2>
+<ul>
+<li>A vertical clip of up to 60 seconds (one clip per export; up to 30 clips per batch).</li>
+<li>An SRT file for that clip. The tool does not transcribe speech: it works with captions you already have.</li>
+<li>Chrome or Edge on a desktop or laptop computer. The MP4 is rendered in your browser, so phones are not supported for export.</li>
+</ul>
+
+<h2>A worked example: a 20-second client short</h2>
+<p>Here is a typical SRT from an interview clip. It looks fine in a text editor, but several cues cause problems once they are burned in:</p>
+<pre>2
+00:00:02,000 --&gt; 00:00:03,100
+Most people quit their side project before it ever makes money
+
+5
+00:00:09,000 --&gt; 00:00:09,300
+Fast.
+
+7
+00:00:12,400 --&gt; 00:00:14,000
+and this is the part nobody tells you about the</pre>
+
+<table>
+<tr><th>Cue</th><th>Problem when burned in</th><th>Fix</th></tr>
+<tr><td>2</td><td>62 characters in 1.1 s: far too fast to read on a phone</td><td>Extend into the following gap or split</td></tr>
+<tr><td>5</td><td>On screen for 0.3 s: it flashes and disappears</td><td>Stretch to a minimum duration using the gap after it</td></tr>
+<tr><td>7</td><td>Line ends on "the": the sentence breaks in an awkward place</td><td>Move the dangling word to the next cue</td></tr>
+</table>
+
+<p>The tool flags each cue with the rule it breaks, applies the fixes it can make automatically, and marks the ones that need your judgment (for example a long sentence squeezed into a fraction of a second, where only rewriting helps). You can edit any caption directly before exporting.</p>
+
+<h2>Step by step</h2>
+<ol>
+<li><strong>Choose the clip and the SRT.</strong> Nothing is uploaded; the files are read by your browser.</li>
+<li><strong>Review the rule check.</strong> Each cue shows characters per second, line length and duration. Use "Apply all fixes" or edit cues one by one.</li>
+<li><strong>Pick the platform preset.</strong> TikTok, Reels or Shorts. The safe zones are approximate guides and you can move the caption position with a slider.</li>
+<li><strong>Pick a style</strong> and check the 9:16 preview with the platform buttons drawn over it.</li>
+<li><strong>Export.</strong> You get a 1080x1920 MP4 with the original sound. Rendering takes several times the clip duration, so a 60-second clip needs a few minutes.</li>
+</ol>
+
+<h2>Free vs Pro</h2>
+<p>Free: the full rule check, the preview, the corrected SRT download and a 4-second sample MP4 with a watermark, so you can verify the result on your own footage before paying.</p>
+<p>Pro: the clean MP4 without watermark and a PDF report listing every change made per cue, useful to send to a client or a reviewer. Pro is $5, paid once, not a subscription.</p>
+<p><a class="cta" href="https://gpdigital.gumroad.com/l/chcqbvs?ref=a1" target="_blank" rel="noopener">Unlock Pro for $5 once</a></p>
+
+<h2>Why keep the footage local</h2>
+<p>Agencies often work under NDAs or with unreleased campaigns. Uploading every draft to a third-party caption service means another copy of the client's material on someone else's server. Burning captions in the browser avoids that step entirely, and it also avoids upload time on large files.</p>
+
+<h2>Limits to know before you start</h2>
+<ul>
+<li>No speech-to-text: bring your own SRT.</li>
+<li>Maximum 60 seconds per clip, 30 clips per batch.</li>
+<li>Export works in Chrome or Edge on a computer.</li>
+<li>Safe zones are approximate, because each app changes its interface over time; always check the preview.</li>
+</ul>
+
+<p><a class="cta" href="../herramientas/shorts_caption_burner_safezone.html">Check your SRT now, free</a></p>
+<style>
+.gp-menu{position:fixed;bottom:16px;left:16px;z-index:99999;font:700 15px/1.4 system-ui,Arial}
+.gp-menu summary{list-style:none;cursor:pointer;background:#1e293b;color:#fff;padding:12px 18px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.gp-menu summary::-webkit-details-marker{display:none}.gp-menu summary:focus-visible,.gp-menu a:focus-visible{outline:3px solid #38bdf8;outline-offset:2px}
+.gp-menu nav{position:absolute;bottom:58px;left:0;width:min(330px,calc(100vw - 32px));max-height:60vh;overflow:auto;box-sizing:border-box;background:#fff;border-radius:14px;padding:8px;box-shadow:0 16px 50px rgba(0,0,0,.35)}
+.gp-menu nav a{display:block;padding:12px;border-radius:8px;color:#0f172a;text-decoration:none;font-weight:600}
+.gp-menu nav a:hover{background:#e2e8f0}.gp-menu nav a[aria-current]{background:#e6f4f1}
+.gp-menu nav small{display:block;color:#0f766e;font-size:13px;font-weight:600}
+@media print{.gp-nav{display:none!important}}</style><details class="gp-nav gp-menu"><summary>More tools</summary><nav><a href="../herramientas/shorts_caption_burner_safezone.html">Burn SRT Captions into Video, TikTok Safe Zone</a><a href="../herramientas/cuenta_cobro_factura.html">Cuenta de cobro y factura PDF con logo</a><a href="../herramientas/resumen_gastos.html">Resumen de gastos por categoría desde CSV</a><a href="../index.html#en">Go to the home page</a></nav></details><a class="gp-nav" href="https://gpdigital.gumroad.com/l/chcqbvs?ref=a1" target="_blank" rel="noopener" style="position:fixed;bottom:16px;z-index:99999;font:700 15px system-ui,Arial;padding:13px 18px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3);right:16px;background:#ff8a00;color:#111">Unlock Pro</a><div class="gp-hueco" style="height:80px"></div></body>
+</html>
